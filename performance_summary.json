@@ -1,0 +1,19 @@
+{
+  "Total Failures (subject-wise)": 433,
+  "Total Entries": 10625,
+  "Overall Pass Percentage": 95.92,
+  "Average Marks per Subject": {
+    "Computer Science": 79.63,
+    "English": 72.84,
+    "Mathematics": 66.28,
+    "Science": 70.47,
+    "Social Science": 75.68
+  },
+  "Section-wise Failures": {
+    "10A": 80,
+    "10B": 100,
+    "10C": 85,
+    "10D": 89,
+    "10E": 79
+  }
+}
